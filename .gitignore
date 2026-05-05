@@ -1,0 +1,45 @@
+# Rust build artifacts
+/target/
+/apps/dashboard-ui/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local Codex / editor state
+.codex
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Runtime artifacts
+*.log
+/logs/
+/recordings/
+/artifacts/
+/runs/
+/data/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+#Bitbot specific
+markets.toml
+fastbot.state.json
+
+#Python Environment
+venv/
+.venv/
+
+
+# Added by cargo
+
+/target
